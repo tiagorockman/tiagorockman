@@ -14,7 +14,7 @@ I am continually striving to stay current with the latest industry best practice
 
 ### Socials
 
-* 🖥️  See my portfolio at [tiagorockman.portifolio](https://tiagorockman.github.io/myPortifolio/)
+* 🖥️  See my portfolio at [tiagorockman.portifolio](https://tiagoneves.tech/)
 *  <p>Join my network <a href="https://www.linkedin.com/in/tiago--neves/" target="_blank">
     <img width="26" height="26" align="center" src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg" alt="Linkedin"/>
   </a> </p> 
