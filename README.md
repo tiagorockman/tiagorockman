@@ -27,6 +27,6 @@ I am continually striving to stay current with the latest industry best practice
 
 * 🖥️  See my portfolio at [Portifolio](https://tiagorockman.github.io/myPortifolio)
 *  <p>Join my network <a href="https://www.linkedin.com/in/tiago--neves/" target="_blank">
-    <img width="26" height="26" align="center" src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg" alt="Linkedin"/>
+    <img width="26" height="26" align="center" src="https://skillicons.dev/icons?i=linkedin" alt="Linkedin"/>
   </a> </p> 
 </p>
