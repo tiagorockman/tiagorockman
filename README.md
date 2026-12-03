@@ -25,8 +25,7 @@ I am continually striving to stay current with the latest industry best practice
 
 ### Socials
 
-* 🖥️  See my portfolio at [Portifolio](https://tiagorockman.github.io/myPortifolio)
-*  <p>Join my network <a href="https://www.linkedin.com/in/tiago--neves/" target="_blank">
-    <img width="26" height="26" align="center" src="https://skillicons.dev/icons?i=linkedin" alt="Linkedin"/>
-  </a> </p> 
+<p>
+  <a href="https://tiago-neves.tech/"><img src="assets/portfolio.png" alt="Portfolio" title="Portfolio" width="48" height="48" /></a>
+  <a href="https://www.linkedin.com/in/tiago--neves/"><img src="assets/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="48" height="48" /></a>
 </p>
